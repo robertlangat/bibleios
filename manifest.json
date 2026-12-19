@@ -1,0 +1,161 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "BFF44F13-0DA5-4B18-8549-521DD25D4D12.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01_home_0_7FF86975-4E87-4947-8489-BD90C6CDA5C6.png",
+        "timestamp" : 1797703189.666
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test1_FirstLaunchShowsVerseOfDay()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test1_FirstLaunchShowsVerseOfDay"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "80EDD71E-0CE7-4DA1-B322-533AA19CFDB3.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "02_reader_genesis_1_0_02F03858-C462-49DF-A73B-AAE18E33482B.png",
+        "timestamp" : 1797703202.117
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test2_ChapterNavigation()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test2_ChapterNavigation"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "C1592D97-9D22-4278-8DE9-4FD47ADAECC5.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "04_search_phrase_0_3093E1C6-0832-4C21-A086-BF750670D16F.png",
+        "timestamp" : 1797703314.248
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "0458C7E7-E054-4CDC-B756-3A6AEE08CCF9.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "03_john_3_16_0_CDDFFDE4-F6B4-4793-8508-2753118BCDC6.png",
+        "timestamp" : 1797703275.755
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test3_SearchReferences()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test3_SearchReferences"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "3F7482A0-FA9D-4668-92A6-239216579C8D.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "06_share_sheet_0_5B042242-2CF0-432F-B784-10B0259EB280.png",
+        "timestamp" : 1797703347.573
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "230D88B8-AC82-47DD-AFF9-385E0CD94FCC.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "05_verse_actions_0_ADEFA1EC-22CE-4917-9C9B-08E788F0AEB6.png",
+        "timestamp" : 1797703339.513
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test4_ShareVerse()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test4_ShareVerse"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "A1389BF9-A4C5-4C69-9633-A6E711ECDCBB.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "09_reader_after_restart_0_15270CAA-0C4E-403A-A97B-E89A5609FD79.png",
+        "timestamp" : 1797703401.737
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "A1A22EE5-A1CD-4037-9C4E-899DBAF08E42.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "08_saved_notes_after_restart_0_8581C196-876F-46FC-9B9A-CB767A60EA31.png",
+        "timestamp" : 1797703396.435
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "073992FD-2113-4EAF-9F29-3BE3AE1CFF0A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "07_marked_verse_0_5FB04511-6EA0-46FD-B781-5A619C7CAA04.png",
+        "timestamp" : 1797703383.788
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test5_NotesAndPositionSurviveRestart()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test5_NotesAndPositionSurviveRestart"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "D3EA184C-4EE8-4859-B3BF-7E57ACE8504E.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "10_settings_dark_0_71B028E6-8EAE-4660-848C-9FD82D8CC704.png",
+        "timestamp" : 1797703413.953
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test6_DarkModeAndSettings()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test6_DarkModeAndSettings"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "D1C3A7DC-5634-487D-A2BE-F5C89252F141.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "15_home_plan_progress_0_74AF0CCD-086F-4E4E-AC39-6ACA47DE7F4A.png",
+        "timestamp" : 1797703438.459
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "DD062E39-8056-4276-84BA-C9A2D74141FD.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "14_plan_detail_0_5E838E36-3B16-4A35-912F-6BD560743172.png",
+        "timestamp" : 1797703434.289
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8840226A-4221-483F-B96E-15FE0783427E",
+        "deviceName" : "iPhone 17 Pro Max",
+        "exportedFileName" : "0CA2EEBA-DE51-4C98-9861-1BF85F1F82E3.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "13_home_with_plan_card_0_208E879E-170E-40BB-9981-0F15B5A42B79.png",
+        "timestamp" : 1797703423.757
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test8_ReadingPlan()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test8_ReadingPlan"
+  }
+]
