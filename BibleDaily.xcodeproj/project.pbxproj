@@ -10,9 +10,12 @@
 		0294B49BD0BF06AB0E01FDD3 /* BibleDailyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC4C1702D156BDD0193BFC23 /* BibleDailyApp.swift */; };
 		0ED32669D1BBCE4CFEE07360 /* Stores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272C2D42177F9B5660F4609E /* Stores.swift */; };
 		1A145A52B90F7C5B07412EF3 /* GoogleUserMessagingPlatform in Frameworks */ = {isa = PBXBuildFile; productRef = 43A7E2E2C00BBC9420837695 /* GoogleUserMessagingPlatform */; };
+		1D06D74855C4D649D148EC3A /* Domain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 968219A6FF704C3287CDB15D /* Domain.swift */; };
 		2BF91DD2D1FFBCFD1BE77AA0 /* Books.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CA7201AED4289C80C62271 /* Books.swift */; };
+		2E3E1B35E4FCC751C6D82354 /* PlansView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 630915E3B49920224D17CFF9 /* PlansView.swift */; };
 		34D14E48662AEB1926927FD4 /* BibleDailyUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD16EE1D7120F91D2D2C3CAD /* BibleDailyUITests.swift */; };
 		4F9A6BA49DEE9BAB5126988A /* Common.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB859BF5B391B44200EA71A2 /* Common.swift */; };
+		5F2993A53076C6D3497736F4 /* VerseOfDayWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A89AF4066A2D4A007CD0C38A /* VerseOfDayWidget.swift */; };
 		613048EF392A9BA80D78137B /* Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC303BA583373CD7804BF72E /* Reminders.swift */; };
 		6E9C86210EB9AF899104807B /* Domain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 968219A6FF704C3287CDB15D /* Domain.swift */; };
 		73CD05DFD29012ECD679021F /* AdConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65E6F2DC71E4E1F22AC2AC9A /* AdConfig.swift */; };
@@ -21,10 +24,15 @@
 		A136116FC4A69F9438E37692 /* Translations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76F3B35CC21B14497402C561 /* Translations.swift */; };
 		B5817244F7B91E0BCEE075F5 /* bible.sqlite in Resources */ = {isa = PBXBuildFile; fileRef = 717D2D083ACF680A3DE5F0C0 /* bible.sqlite */; };
 		BB0B5CF88AD6DE6B5A486196 /* Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4065DEE7FEF7D3D65EF907A /* Screens.swift */; };
+		CD42C7E1FF213BF911FB0A85 /* Translations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76F3B35CC21B14497402C561 /* Translations.swift */; };
+		CE571869B20338AD6A593CAF /* ReadingPlans.swift in Sources */ = {isa = PBXBuildFile; fileRef = 985E5F09B4D29D3555618DE6 /* ReadingPlans.swift */; };
 		DE4AB00C86956BC610F4FC7D /* ReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C7099B1BBF19905A3CA9778 /* ReaderView.swift */; };
+		DECCD9DF89C08B6AF2C1F35C /* votd.json in Resources */ = {isa = PBXBuildFile; fileRef = 075790A89CB0C69466EDC92B /* votd.json */; };
 		E0F7BC8D8A1C64472D5375AF /* AdsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC6821A9F7E22600129544B5 /* AdsManager.swift */; };
+		E95F538A4DF5C10C160E07B2 /* Books.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CA7201AED4289C80C62271 /* Books.swift */; };
 		F0E856CE6DC04BB15CDEEB20 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DB3408E80E573C2FCF350FDE /* PrivacyInfo.xcprivacy */; };
 		FDB47042D1C9FD2E1D06D4DC /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 9E3EC0680A5D9201B2311A7D /* GoogleMobileAds */; };
+		FE8FCF609902BAB9D55AD935 /* BibleDailyWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 27E43FF53C3D6E05B54AD546 /* BibleDailyWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -42,24 +50,51 @@
 			remoteGlobalIDString = F3DF2C9ECFD9648DFEDB3036;
 			remoteInfo = BibleDaily;
 		};
+		DC805C455B6E72EEEC106788 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89FB840BE530F5AB75072D22 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA2422650396F9EC5947D090;
+			remoteInfo = BibleDailyWidget;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		962E231D93EDCA4D6B27B5DB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FE8FCF609902BAB9D55AD935 /* BibleDailyWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		067F2D27673D66082A22C4FA /* BibleDailyUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BibleDailyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		06C16BB9C2E8F3830BA985D1 /* BibleDailyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BibleDailyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		075790A89CB0C69466EDC92B /* votd.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = votd.json; sourceTree = "<group>"; };
 		1516913A89203A46AA4B718D /* BibleDailyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BibleDailyTests.swift; sourceTree = "<group>"; };
 		18CA7201AED4289C80C62271 /* Books.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Books.swift; sourceTree = "<group>"; };
 		272C2D42177F9B5660F4609E /* Stores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stores.swift; sourceTree = "<group>"; };
+		27E43FF53C3D6E05B54AD546 /* BibleDailyWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = BibleDailyWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		42DB67CA5200EFFC4DCDDDD0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		630915E3B49920224D17CFF9 /* PlansView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlansView.swift; sourceTree = "<group>"; };
 		65E6F2DC71E4E1F22AC2AC9A /* AdConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdConfig.swift; sourceTree = "<group>"; };
 		717D2D083ACF680A3DE5F0C0 /* bible.sqlite */ = {isa = PBXFileReference; lastKnownFileType = file; path = bible.sqlite; sourceTree = "<group>"; };
 		76F3B35CC21B14497402C561 /* Translations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Translations.swift; sourceTree = "<group>"; };
 		83CD699F86527AA46B4E5A6E /* BibleDaily.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BibleDaily.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		94E4FEAB193272E74C31D5F7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		968219A6FF704C3287CDB15D /* Domain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Domain.swift; sourceTree = "<group>"; };
+		985E5F09B4D29D3555618DE6 /* ReadingPlans.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingPlans.swift; sourceTree = "<group>"; };
 		9C7099B1BBF19905A3CA9778 /* ReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderView.swift; sourceTree = "<group>"; };
 		A4065DEE7FEF7D3D65EF907A /* Screens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screens.swift; sourceTree = "<group>"; };
+		A89AF4066A2D4A007CD0C38A /* VerseOfDayWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerseOfDayWidget.swift; sourceTree = "<group>"; };
 		AC4C1702D156BDD0193BFC23 /* BibleDailyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BibleDailyApp.swift; sourceTree = "<group>"; };
+		B20E33293E5F905B4B978FE8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		BC303BA583373CD7804BF72E /* Reminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reminders.swift; sourceTree = "<group>"; };
 		DB3408E80E573C2FCF350FDE /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		DC6821A9F7E22600129544B5 /* AdsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsManager.swift; sourceTree = "<group>"; };
@@ -137,6 +172,7 @@
 				703F3B7A6198B8BFC199345F /* BibleDaily */,
 				184B3E17CF03AAC8E1166B8B /* BibleDailyTests */,
 				A05A85C47FAA44C301E80162 /* BibleDailyUITests */,
+				BC7AA73ABEBF70D0FB48CEA0 /* BibleDailyWidget */,
 				9C59C1DC06387158693F8D2E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -147,6 +183,7 @@
 				83CD699F86527AA46B4E5A6E /* BibleDaily.app */,
 				06C16BB9C2E8F3830BA985D1 /* BibleDailyTests.xctest */,
 				067F2D27673D66082A22C4FA /* BibleDailyUITests.xctest */,
+				27E43FF53C3D6E05B54AD546 /* BibleDailyWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -163,6 +200,7 @@
 			isa = PBXGroup;
 			children = (
 				968219A6FF704C3287CDB15D /* Domain.swift */,
+				985E5F09B4D29D3555618DE6 /* ReadingPlans.swift */,
 			);
 			path = Domain;
 			sourceTree = "<group>";
@@ -176,10 +214,21 @@
 			path = Ads;
 			sourceTree = "<group>";
 		};
+		BC7AA73ABEBF70D0FB48CEA0 /* BibleDailyWidget */ = {
+			isa = PBXGroup;
+			children = (
+				B20E33293E5F905B4B978FE8 /* Info.plist */,
+				A89AF4066A2D4A007CD0C38A /* VerseOfDayWidget.swift */,
+				075790A89CB0C69466EDC92B /* votd.json */,
+			);
+			path = BibleDailyWidget;
+			sourceTree = "<group>";
+		};
 		D95F62C3E4A255FE5E5E93B7 /* UI */ = {
 			isa = PBXGroup;
 			children = (
 				FB859BF5B391B44200EA71A2 /* Common.swift */,
+				630915E3B49920224D17CFF9 /* PlansView.swift */,
 				9C7099B1BBF19905A3CA9778 /* ReaderView.swift */,
 				A4065DEE7FEF7D3D65EF907A /* Screens.swift */,
 			);
@@ -214,10 +263,12 @@
 				94D9D2971063A13EF6DBFE06 /* Sources */,
 				CDC3B7994A4A7643C4D98CDC /* Resources */,
 				1A1C1204FDF61E9F31F20F33 /* Frameworks */,
+				962E231D93EDCA4D6B27B5DB /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				7414261F5FD0FE652C461C9B /* PBXTargetDependency */,
 			);
 			name = BibleDaily;
 			packageProductDependencies = (
@@ -227,6 +278,24 @@
 			productName = BibleDaily;
 			productReference = 83CD699F86527AA46B4E5A6E /* BibleDaily.app */;
 			productType = "com.apple.product-type.application";
+		};
+		FA2422650396F9EC5947D090 /* BibleDailyWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 424865FBCB9C5EEE39679A14 /* Build configuration list for PBXNativeTarget "BibleDailyWidget" */;
+			buildPhases = (
+				F13D98B9ED8CEF88FC5848A7 /* Sources */,
+				50FD3649C2E9C4A3205FEB15 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BibleDailyWidget;
+			packageProductDependencies = (
+			);
+			productName = BibleDailyWidget;
+			productReference = 27E43FF53C3D6E05B54AD546 /* BibleDailyWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 		FEDF03077F7E5B8109CCB0CB /* BibleDailyTests */ = {
 			isa = PBXNativeTarget;
@@ -262,6 +331,9 @@
 					F3DF2C9ECFD9648DFEDB3036 = {
 						DevelopmentTeam = "";
 					};
+					FA2422650396F9EC5947D090 = {
+						DevelopmentTeam = "";
+					};
 					FEDF03077F7E5B8109CCB0CB = {
 						DevelopmentTeam = "";
 					};
@@ -286,6 +358,7 @@
 			projectRoot = "";
 			targets = (
 				F3DF2C9ECFD9648DFEDB3036 /* BibleDaily */,
+				FA2422650396F9EC5947D090 /* BibleDailyWidget */,
 				FEDF03077F7E5B8109CCB0CB /* BibleDailyTests */,
 				4369866AEC6DF3A40670E0EF /* BibleDailyUITests */,
 			);
@@ -293,6 +366,14 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		50FD3649C2E9C4A3205FEB15 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DECCD9DF89C08B6AF2C1F35C /* votd.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		CDC3B7994A4A7643C4D98CDC /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -316,7 +397,9 @@
 				2BF91DD2D1FFBCFD1BE77AA0 /* Books.swift in Sources */,
 				4F9A6BA49DEE9BAB5126988A /* Common.swift in Sources */,
 				6E9C86210EB9AF899104807B /* Domain.swift in Sources */,
+				2E3E1B35E4FCC751C6D82354 /* PlansView.swift in Sources */,
 				DE4AB00C86956BC610F4FC7D /* ReaderView.swift in Sources */,
+				CE571869B20338AD6A593CAF /* ReadingPlans.swift in Sources */,
 				613048EF392A9BA80D78137B /* Reminders.swift in Sources */,
 				BB0B5CF88AD6DE6B5A486196 /* Screens.swift in Sources */,
 				0ED32669D1BBCE4CFEE07360 /* Stores.swift in Sources */,
@@ -340,6 +423,17 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F13D98B9ED8CEF88FC5848A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E95F538A4DF5C10C160E07B2 /* Books.swift in Sources */,
+				1D06D74855C4D649D148EC3A /* Domain.swift in Sources */,
+				CD42C7E1FF213BF911FB0A85 /* Translations.swift in Sources */,
+				5F2993A53076C6D3497736F4 /* VerseOfDayWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -347,6 +441,11 @@
 			isa = PBXTargetDependency;
 			target = F3DF2C9ECFD9648DFEDB3036 /* BibleDaily */;
 			targetProxy = 962B7CEA147BCBAE3629FA16 /* PBXContainerItemProxy */;
+		};
+		7414261F5FD0FE652C461C9B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA2422650396F9EC5947D090 /* BibleDailyWidget */;
+			targetProxy = DC805C455B6E72EEEC106788 /* PBXContainerItemProxy */;
 		};
 		B10F6E48009BD6E5C48396B0 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -472,6 +571,24 @@
 			};
 			name = Debug;
 		};
+		889AB4F43827C397A0D3690B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				INFOPLIST_FILE = BibleDailyWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.robertlangat.bibledaily.widget;
+				PRODUCT_NAME = BibleDailyWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
 		ABB0D760AE776E2DEB67A625 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -491,6 +608,24 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.robertlangat.bibledaily;
 				PRODUCT_NAME = BibleDaily;
 				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B8E6483E0F8B9ED0315B7A65 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				INFOPLIST_FILE = BibleDailyWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.robertlangat.bibledaily.widget;
+				PRODUCT_NAME = BibleDailyWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
@@ -603,6 +738,15 @@
 			buildConfigurations = (
 				E174959691D15F008CA331E4 /* Debug */,
 				08F4DD718DB809608DA4FB8F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		424865FBCB9C5EEE39679A14 /* Build configuration list for PBXNativeTarget "BibleDailyWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				889AB4F43827C397A0D3690B /* Debug */,
+				B8E6483E0F8B9ED0315B7A65 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
