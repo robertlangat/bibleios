@@ -14,6 +14,7 @@ struct BibleDailyApp: App {
     @StateObject private var settings: SettingsStore
     @StateObject private var marks: MarksStore
     @StateObject private var state: AppState
+    @StateObject private var plans: PlanStore
     @Environment(\.scenePhase) private var scenePhase
 
     init() {
@@ -21,6 +22,7 @@ struct BibleDailyApp: App {
         _settings = StateObject(wrappedValue: s)
         _marks = StateObject(wrappedValue: MarksStore(reset: LaunchOptions.resetData))
         _state = StateObject(wrappedValue: AppState(settings: s))
+        _plans = StateObject(wrappedValue: PlanStore(reset: LaunchOptions.resetData))
         UNUserNotificationCenter.current().delegate = NotificationDelegate.shared
     }
 
@@ -30,6 +32,8 @@ struct BibleDailyApp: App {
                 .environmentObject(settings)
                 .environmentObject(marks)
                 .environmentObject(state)
+                .environmentObject(plans)
+                .onOpenURL { url in state.handle(url) }
                 .preferredColorScheme(settings.theme.colorScheme)
                 .tint(.primary)
         }
@@ -101,6 +105,16 @@ final class AppState: ObservableObject {
     }
 
     func refreshDate() { today = Date() }
+
+    /// Opens links such as bibledaily://read?book=43&chapter=3&verse=16 (used by the widget).
+    func handle(_ url: URL) {
+        guard url.scheme == "bibledaily", url.host == "read",
+              let items = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems else { return }
+        func value(_ name: String) -> Int? { items.first { $0.name == name }?.value.flatMap(Int.init) }
+        guard let b = value("book"), let book = Books.bookOrNil(b) else { return }
+        let c = min(max(value("chapter") ?? 1, 1), book.chapters)
+        open(book: b, chapter: c, verse: value("verse"))
+    }
 }
 
 struct RootView: View {

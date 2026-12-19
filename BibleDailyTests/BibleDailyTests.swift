@@ -112,3 +112,62 @@ final class BundledBibleTests: XCTestCase {
         XCTAssertFalse(store.search(Translations.web, "shepherd").verses.isEmpty)
     }
 }
+
+@MainActor
+final class ReadingPlanTests: XCTestCase {
+    func testPlansCoverEveryChapterExactlyOnce() {
+        XCTAssertEqual(ReadingPlans.plan("bible-365")!.chapterCount, 1189)
+        XCTAssertEqual(ReadingPlans.plan("bible-365")!.dayCount, 365)
+        XCTAssertEqual(ReadingPlans.plan("gospels-30")!.chapterCount, 89)
+        XCTAssertEqual(ReadingPlans.plan("psalms-30")!.chapterCount, 150)
+        XCTAssertEqual(ReadingPlans.plan("nt-90")!.chapterCount, 260)
+        for plan in ReadingPlans.all {
+            let flat = plan.days.flatMap { $0 }
+            XCTAssertEqual(Set(flat).count, flat.count, plan.id)
+            XCTAssertFalse(plan.days.contains { $0.isEmpty }, plan.id)
+            let sizes = plan.days.map(\.count)
+            XCTAssertLessThanOrEqual(sizes.max()! - sizes.min()!, 1, plan.id)
+        }
+    }
+
+    func testLabels() {
+        let g = ReadingPlans.plan("gospels-30")!
+        XCTAssertEqual(g.label(day: 1), "Matthew 1–2")
+        XCTAssertEqual(ReadingPlans.label([ChapterRef(book: 40, chapter: 28), ChapterRef(book: 41, chapter: 1), ChapterRef(book: 41, chapter: 2)]),
+                       "Matthew 28, Mark 1–2")
+        XCTAssertEqual(ReadingPlans.plan("proverbs-31")!.label(day: 3), "Proverbs 3")
+    }
+
+    func testProgressAndStreak() {
+        let store = PlanStore(reset: true)
+        let plan = ReadingPlans.plan("psalms-30")!
+        let cal = Calendar.current
+        let day1 = cal.date(from: DateComponents(year: 2026, month: 12, day: 1, hour: 8))!
+        store.start(plan, now: day1)
+        XCTAssertEqual(store.activePlan?.id, "psalms-30")
+        XCTAssertEqual(store.nextDay(plan), 1)
+        store.toggle(plan, day: 1, now: day1)
+        store.toggle(plan, day: 2, now: cal.date(byAdding: .day, value: 1, to: day1)!)
+        store.toggle(plan, day: 3, now: cal.date(byAdding: .day, value: 2, to: day1)!)
+        XCTAssertEqual(store.nextDay(plan), 4)
+        XCTAssertEqual(store.streak(now: cal.date(byAdding: .day, value: 2, to: day1)!), 3)
+        XCTAssertEqual(store.streak(now: cal.date(byAdding: .day, value: 3, to: day1)!), 3, "streak kept until the day ends")
+        XCTAssertEqual(store.streak(now: cal.date(byAdding: .day, value: 5, to: day1)!), 0)
+        store.toggle(plan, day: 2)
+        XCTAssertEqual(store.nextDay(plan), 2)
+        store.stop(plan)
+        XCTAssertNil(store.activePlan)
+        _ = PlanStore(reset: true)
+    }
+
+    func testWidgetLinkOpensVerse() {
+        let settings = SettingsStore(reset: true)
+        let state = AppState(settings: settings)
+        state.handle(URL(string: "bibledaily://read?book=19&chapter=23&verse=1")!)
+        XCTAssertEqual(state.book, 19)
+        XCTAssertEqual(state.chapter, 23)
+        XCTAssertEqual(state.tab, .read)
+        state.handle(URL(string: "https://example.com")!)
+        XCTAssertEqual(state.book, 19)
+    }
+}

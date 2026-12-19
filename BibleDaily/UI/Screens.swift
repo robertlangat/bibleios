@@ -11,6 +11,7 @@ struct HomeView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
                     verseOfTheDay
+                    PlanHomeCard()
                     continueReading
                     reminderCard
                     Text("\(settings.translation.name) (\(settings.translation.abbreviation)) · \(settings.translation.license). Reading and search work offline.")
@@ -379,6 +380,11 @@ struct SettingsView: View {
                     }
                 }
             } header: { Text("Daily reminder") } footer: { Text("Shows the verse of the day as a notification.") }
+            Section("Home Screen widget") {
+                Label("Add the Verse of the Day widget: touch and hold your Home Screen, tap Edit › Add Widget, then search for Bible Daily. It also works on the Lock Screen.",
+                      systemImage: "rectangle.on.rectangle")
+                    .font(.footnote)
+            }
             if ads.privacyOptionsRequired {
                 Section("Ads") {
                     Button("Ad privacy choices") { ads.showPrivacyOptions() }

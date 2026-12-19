@@ -26,6 +26,7 @@ targets:
     dependencies:
       - package: GoogleMobileAds
       - package: GoogleUserMessagingPlatform
+      - target: BibleDailyWidget
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.robertlangat.bibledaily
@@ -46,6 +47,9 @@ targets:
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown]
         UIRequiresFullScreen: true
         ITSAppUsesNonExemptEncryption: false
+        CFBundleURLTypes:
+          - CFBundleURLName: com.robertlangat.bibledaily
+            CFBundleURLSchemes: [bibledaily]
         # AdMob iOS App ID for Bible Daily (ad unit IDs are in BibleDaily/Ads/AdConfig.swift).
         GADApplicationIdentifier: ca-app-pub-8306955081407788~4913320752
         NSUserTrackingUsageDescription: Your data will be used to show you more relevant ads. Bible Daily works fully without tracking.
@@ -101,6 +105,29 @@ targets:
           - SKAdNetworkIdentifier: 3rd42ekr43.skadnetwork
           - SKAdNetworkIdentifier: 97r2b46745.skadnetwork
           - SKAdNetworkIdentifier: 3qcr597p9d.skadnetwork
+  BibleDailyWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: BibleDailyWidget
+      - path: BibleDaily/Domain/Domain.swift
+      - path: BibleDaily/Data/Books.swift
+      - path: BibleDaily/Data/Translations.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.robertlangat.bibledaily.widget
+        PRODUCT_NAME: BibleDailyWidget
+        TARGETED_DEVICE_FAMILY: "1"
+        SKIP_INSTALL: YES
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: ""
+    info:
+      path: BibleDailyWidget/Info.plist
+      properties:
+        CFBundleDisplayName: Bible Daily
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
   BibleDailyTests:
     type: bundle.unit-test
     platform: iOS

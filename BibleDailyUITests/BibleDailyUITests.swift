@@ -232,4 +232,40 @@ final class BibleDailyUITests: XCTestCase {
         screenshot(app, "12_interstitial_ad")
         XCTAssertTrue(adShown, "Interstitial did not appear. Ads status: \(element(app, "ads_status").label)")
     }
+
+    func test8_ReadingPlan() {
+        let app = launch(reset: true)
+        let card = element(app, "reading_plans_card")
+        XCTAssertTrue(card.waitForExistence(timeout: 10))
+        screenshot(app, "13_home_with_plan_card")
+        card.tap()
+        tapUntilHittable(app, "plan_gospels-30")
+        XCTAssertTrue(element(app, "plan_start").waitForExistence(timeout: 5))
+        element(app, "plan_start").tap()
+        element(app, "day_1_toggle").tap()
+        let progress = NSPredicate(format: "label CONTAINS '1 of 30 days'")
+        wait(for: [expectation(for: progress, evaluatedWith: element(app, "plan_progress"))], timeout: 5)
+        screenshot(app, "14_plan_detail")
+
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(element(app, "plan_streak").waitForExistence(timeout: 5))
+        XCTAssertTrue(element(app, "plan_next_reading").label.contains("Day 2"))
+        screenshot(app, "15_home_plan_progress")
+
+        element(app, "plan_read_today").tap()
+        waitForTitle(app, "Matthew 3")
+
+        // Progress survives a restart.
+        app.terminate()
+        let again = launch(reset: false)
+        XCTAssertTrue(element(again, "plan_streak").waitForExistence(timeout: 10))
+    }
+
+    func test9_WidgetLinkOpensVerse() {
+        let app = launch(reset: true)
+        XCTAssertTrue(element(app, "votd_text").waitForExistence(timeout: 10))
+        app.open(URL(string: "bibledaily://read?book=19&chapter=23&verse=1")!)
+        waitForTitle(app, "Psalms 23")
+    }
 }
