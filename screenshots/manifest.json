@@ -1,0 +1,194 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "ED432B2B-DEEE-47C6-A39A-640E09F5953A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "01_home_0_AA2F1DA1-0219-41D8-9AC6-4E3A2776E21B.png",
+        "timestamp" : 1797702340.768
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test1_FirstLaunchShowsVerseOfDay()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test1_FirstLaunchShowsVerseOfDay"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "B2F9B4AB-6C01-480E-AED3-6C0C3ED6B8CF.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "02_reader_genesis_1_0_540FB0C8-2575-4460-9FA9-8C5482010CD9.png",
+        "timestamp" : 1797702354.311
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test2_ChapterNavigation()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test2_ChapterNavigation"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "95F3EF38-D599-401F-9715-02A3F8C9204D.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "04_search_phrase_0_1A7A0618-6767-48A3-87B8-CC93E700CB74.png",
+        "timestamp" : 1797702464.791
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "77E8CC6B-DECB-4EF0-8A8A-8DB60B55BD64.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "03_john_3_16_0_50B1F952-0CB5-4715-A0D0-060F241D2F3E.png",
+        "timestamp" : 1797702430.189
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test3_SearchReferences()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test3_SearchReferences"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "21BE737A-B816-4499-8557-90D898202709.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "06_share_sheet_0_0E54ED7E-C4F4-46A1-9ABF-227445421897.png",
+        "timestamp" : 1797702501.642
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "34396F80-93F0-4FA3-BA0D-BCE0AFDC041C.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "05_verse_actions_0_A60DAE43-6668-46BA-883D-C7D89C85D116.png",
+        "timestamp" : 1797702493.56
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test4_ShareVerse()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test4_ShareVerse"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "146BCF80-5FFB-4C4F-ACBB-BBD1B9DD51AC.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "09_reader_after_restart_0_4510375D-0591-4A29-856F-8128E846F5F8.png",
+        "timestamp" : 1797702564.253
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "A864C110-5D0B-4243-86F9-535EB8804942.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "08_saved_notes_after_restart_0_0BB543E4-B57A-4C9F-802F-41A244CDF533.png",
+        "timestamp" : 1797702559.095
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "1EC9EFCE-9BF3-4BE4-8CE2-F66E7C6BD683.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "07_marked_verse_0_6E87C99F-53AC-42AF-944D-763577885B04.png",
+        "timestamp" : 1797702537.949
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test5_NotesAndPositionSurviveRestart()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test5_NotesAndPositionSurviveRestart"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "FA820750-3021-4566-B1A2-9A0FCD58C038.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "10_settings_dark_0_B1709135-BBE4-4A89-931E-69CDDF287432.png",
+        "timestamp" : 1797702581.641
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test6_DarkModeAndSettings()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test6_DarkModeAndSettings"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "D0FDEFC3-1C82-4D47-85E8-82A8C344297A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "12_interstitial_ad_0_2A6360D9-ACF3-4137-81E0-28D40B895599.png",
+        "timestamp" : 1797702663.563
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "7F5F9BB0-0587-4F04-AE49-82AFD1F01BDB.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "11c_reader_with_banner_0_240865F1-2AB9-455D-824B-CDA1E4A3D5A4.png",
+        "timestamp" : 1797702641.236
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "13C06F36-8301-452A-91CA-929BD7AB53CD.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "11_banner_ad_0_0E7D5B92-CD3D-4A57-888D-90ABF8F08701.png",
+        "timestamp" : 1797702628.171
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test7_TestAdsLoad()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test7_TestAdsLoad"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "FB9D2DEE-59E2-46FA-80D4-1606146DAC27.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "15_home_plan_progress_0_E2F24090-99D5-4B6F-9D37-BD98E57202F7.png",
+        "timestamp" : 1797702686.637
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "5732DB9C-A1C1-4000-938C-727780F0ED9C.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "14_plan_detail_0_4924EC17-A80C-4887-B882-C8EDF4CD24D9.png",
+        "timestamp" : 1797702683.123
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "364BE462-64FB-4DF8-8207-68405537E436",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "A56C78AB-6285-4E96-B958-47FA3CE4D139.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "13_home_with_plan_card_0_D4BE22A0-6B7C-4F68-9B77-5F6546E1B4A2.png",
+        "timestamp" : 1797702674.645
+      }
+    ],
+    "testIdentifier" : "BibleDailyUITests/test8_ReadingPlan()",
+    "testIdentifierURL" : "test://com.apple.xcode/BibleDaily/BibleDailyUITests/BibleDailyUITests/test8_ReadingPlan"
+  }
+]
